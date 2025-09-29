@@ -1,0 +1,74 @@
+# ===== Java =====
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# ===== VS Code =====
+.vscode/
+.history/
+.settings/  # às vezes criada por extensões
+
+# ===== Build dirs comuns =====
+/bin/
+/out/
+/build/
+/target/
+
+# ===== Maven =====
+.mvn/timing.properties
+# (se usar Maven Wrapper, mantenha o wrapper no repo)
+# !.mvn/wrapper/maven-wrapper.jar
+# !mvnw
+# !mvnw.cmd
+
+# ===== Gradle =====
+.gradle/
+**/build/
+gradle-app.setting
+# (se usar Gradle Wrapper, mantenha o wrapper no repo)
+# !gradlew
+# !gradlew.bat
+# !gradle/wrapper/gradle-wrapper.jar
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ===== Eclipse =====
+.project
+.classpath
+.cproject
+.settings/
+.loadpath
+
+# ===== NetBeans =====
+nbbuild/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+/nbproject/
+
+# ===== SO / Editor =====
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# ===== Ambientes / Segredos (se existir) =====
+.env
+.env.*
+*.keystore
+*.pfx
+*.pem
+*.crt
+*.key
